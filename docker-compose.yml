@@ -82,7 +82,7 @@ services:
       DB_PASSWORD: ${DB_PASSWORD:-shoemoneyx}
 
   mariadb:
-    image: mariadb:13@sha256:54f493ea0d60b621a5bff84e5b20100f8b86b6efa6b79158e04756c5194a5e4d
+    image: mariadb:13@sha256:396c449ce655b679f6abca2ecbcf7c2dfe1df233b3f22d83f2db17d5fcd1006c
     restart: unless-stopped
     logging: *logging
     mem_limit: ${MEM_MARIADB:-384m}
@@ -143,7 +143,7 @@ services:
     # Nightly gzip'd mariadb-dump into the `backups` volume, newest 7 kept (docker/backup.sh).
     # Same disk as the live DB: guards against a bad migration / dropped table, NOT volume loss —
     # pair with EBS snapshots (docs/HOSTED_IMAGE.md#backups-and-snapshots).
-    image: mariadb:13@sha256:54f493ea0d60b621a5bff84e5b20100f8b86b6efa6b79158e04756c5194a5e4d
+    image: mariadb:13@sha256:396c449ce655b679f6abca2ecbcf7c2dfe1df233b3f22d83f2db17d5fcd1006c
     restart: unless-stopped
     logging: *logging
     mem_limit: ${MEM_BACKUP:-96m}
