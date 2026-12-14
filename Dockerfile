@@ -55,7 +55,7 @@ RUN chmod +x /entrypoint.sh && mkdir -p storage/logs storage/framework/{cache,se
 ENV ROLE=worker WORKERS=0 REDIS_CLIENT=phpredis DESK_IN_CONTAINER=1
 ENTRYPOINT ["/entrypoint.sh"]
 
-FROM nginx:1.31-alpine@sha256:fb4658584bd9a916ffb6f6e365f97c25cfdb2923801f551ea08356e695f14ff7 AS nginx
+FROM nginx:1.31-alpine@sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8 AS nginx
 # No TLS key at build time: a key baked into this public image would be shared by every install.
 # docker/nginx-tls-init.sh mints a per-install pair on first start into the tls-data volume.
 RUN apk add --no-cache openssl
