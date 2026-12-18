@@ -6,9 +6,9 @@
 # Run PYTHON=python3.12 bash ops/image/test-certbot-requirements.sh before rebuilding.
 # certbot must stay >= 5.4 for IP-address certificates. Keep typing_extensions:
 # pyOpenSSL needs it on Python < 3.13 even if a newer interpreter omits it.
-acme==5.12.0 \
-    --hash=sha256:23aad737522ab124a94d82a6ccca9fff0e35ef448e2ca1841e684c792d1bfb69 \
-    --hash=sha256:e4270f5c0b9d1999ccac9ea8eda5b183cd29ac9832daaf3edf37765187644b50
+acme==5.12.1 \
+    --hash=sha256:d237d423c546f3de27c39e6d7aa941fd26c3ad58f5cd4d93c03c0d9bff05a924 \
+    --hash=sha256:e1076bda0abdc25631d900306f72f128bd020875b90b2e9b8cacabc0d149e1f0
 certbot==5.12.0 \
     --hash=sha256:77d3f9c7d618194ff3499ce0c971a4c0debae9226c3e23e9f8d64f858a2a1684 \
     --hash=sha256:e97419410ef125091882fbd8b14229d3a743c563724a354d682ad639a45fee96
